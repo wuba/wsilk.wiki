@@ -26,7 +26,7 @@ ifndef::sourcedir[:sourcedir: ../../main/java]
 
 == 原理
 
-image::1681993720290.jpg[原理]
+image::https://raw.githubusercontent.com/neaudiy/wsilk-doc/main/src/docs/asciidoc/images/1681993720290.jpg[原理]
 
  
 [#start]
