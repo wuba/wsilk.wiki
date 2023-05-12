@@ -166,14 +166,6 @@ image::https://github.com/neaudiy/wsilk-doc/raw/main/src/docs/asciidoc/images/16
 ----
  注意，scope 可以设置成  provided 即可，我们引入它的目的 是要使用他的注解，但是我们环境或者生成的代码不依赖它，所以provided就可以了
  
-=== 问题
-[IMPORTANT]
-====
-假如引入的插件中，报错，找不到tool.jar，你可以找到jdk8中的tool.jar放到相应目录
-
-windows   需要在   ${JAVA_HOME}/lib/tools.jar 目录下
-
-mac/linux 需要在 ${java.home}/../lib/tools.jar 目录下
 
 
 ====
