@@ -82,7 +82,7 @@ image::https://raw.githubusercontent.com/neaudiy/wsilk-doc/main/src/docs/asciido
 ----
 功能区域说明：
 
-image::1681994218878.jpg[配置说明]
+image::https://github.com/neaudiy/wsilk-doc/raw/main/src/docs/asciidoc/images/1681994218878.jpg[配置说明]
 
 
 [cols=3*]
@@ -828,7 +828,7 @@ com.wuba.wsilk.sample.spi.WsilkService
  
    override=true,生成的代码结构如下
    
-image::1681994369412.jpg[原理]
+image::https://raw.githubusercontent.com/neaudiy/wsilk-doc/main/src/docs/asciidoc/images/1681994369412.jpg[原理]
    
  我们能看到三个区域
  
@@ -888,4 +888,4 @@ https://igit.58corp.com/opensource/wsilk-sample
 
 === 加入讨论
 
-image::1681994584675.jpg[原理]
+image::https://raw.githubusercontent.com/neaudiy/wsilk-doc/main/src/docs/asciidoc/images/1681994584675.jpg[原理]
