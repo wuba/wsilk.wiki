@@ -440,6 +440,9 @@ public class UserMapper {
  
 [source,java]
 ----
+
+ package build;
+
   @Inherited
   @Retention(RetentionPolicy.RUNTIME)
   @Target({ ElementType.TYPE })
@@ -487,6 +490,9 @@ public class UserMapper {
 
 [source,java]
 ----
+package build;
+
+
 @Support(value = Builder.class, suffix = "Builder", override = false)
 public class BuilderSerializer extends SingleJavaSerializer<SourceEntityMeta> {
 
@@ -553,7 +559,9 @@ public class BuilderSerializer extends SingleJavaSerializer<SourceEntityMeta> {
 }
 ----
 
- 编写好了生成器后打成jar包 假如jar为
+
+在生成器项目下创建文件 META-INF/wsilk 指定生成器的包路径为build
+编写好了生成器后打成jar包 假如jar为
 
 [source,xml]
 ----
