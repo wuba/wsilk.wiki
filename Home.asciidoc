@@ -47,7 +47,7 @@ image::https://raw.githubusercontent.com/neaudiy/wsilk-doc/main/src/docs/asciido
 [source,xml]
 ----
 <plugin>
-  <groupId>com.wuba</groupId>
+  <groupId>io.github.wuba</groupId>
   <artifactId>wsilk-maven-plugin</artifactId>
   <version>${wsilk-version}</version>
 	 <executions>
@@ -68,12 +68,12 @@ image::https://raw.githubusercontent.com/neaudiy/wsilk-doc/main/src/docs/asciido
 	</configuration>
 	<dependencies>
 	 <dependency>
-		<groupId>com.wuba</groupId>
+		<groupId>io.github.wuba</groupId>
 		<artifactId>wsilk-core</artifactId>
 		<version>${wsilk-version}</version>
 	 </dependency>
 	 <dependency>
-	  <groupId>com.wuba</groupId>
+	  <groupId>io.github.wuba</groupId>
 	  <artifactId>wsilk-producer</artifactId>
 	  <version>${wsilk-version}</version>
 	 </dependency>
@@ -133,7 +133,7 @@ image::https://github.com/neaudiy/wsilk-doc/raw/main/src/docs/asciidoc/images/16
  wsilk的核心包，它主要是提供元数据收集器、组织各种生成器、解析和获得各种资源、通过生成器生成源码或者其他文件
  
 <dependency>
-  <groupId>com.wuba</groupId>
+  <groupId>io.github.wuba</groupId>
   <artifactId>wsilk-core</artifactId>
   <version>${wsilk-version}</version>
 </dependency>
@@ -144,7 +144,7 @@ image::https://github.com/neaudiy/wsilk-doc/raw/main/src/docs/asciidoc/images/16
    wsilk的生成器，这个生成器是我们开发的，主要完成一些常规功能，也用于指导大家开发和感受代码生成器
    
 <dependency>
-  <groupId>com.wuba</groupId>
+  <groupId>io.github.wuba</groupId>
   <artifactId>wsilk-producer</artifactId>
   <version>${wsilk-version}</version>
 </dependency>
@@ -158,7 +158,7 @@ image::https://github.com/neaudiy/wsilk-doc/raw/main/src/docs/asciidoc/images/16
 [source,xml]
 ----
 <dependency>
-  <groupId>com.wuba</groupId>
+  <groupId>io.github.wuba</groupId>
   <artifactId>wsilk-producer</artifactId>
   <version>${wsilk-version}</version>
   <scope>provided</scope>
@@ -375,13 +375,13 @@ public class UserMapper {
 [source,xml]
 ----
 <dependency>
-  <groupId>com.wuba</groupId>
+  <groupId>io.github.wuba</groupId>
   <artifactId>wsilk-core</artifactId>
   <version>${wsilk-version}</version>
 </dependency>
 
 <dependency>
-  <groupId>com.wuba</groupId>
+  <groupId>io.github.wuba</groupId>
   <artifactId>wsilk-codegen</artifactId>
   <version>${wsilk-version}</version>
 </dependency>
@@ -570,7 +570,7 @@ public class BuilderSerializer extends SingleJavaSerializer<SourceEntityMeta> {
 [source,xml]
 ----
 <plugin>
-  <groupId>com.wuba</groupId>
+  <groupId>io.github.wuba</groupId>
   <artifactId>wsilk-maven-plugin</artifactId>
   <version>${wsilk-version}</version>
 	 <executions>
@@ -585,7 +585,7 @@ public class BuilderSerializer extends SingleJavaSerializer<SourceEntityMeta> {
 	</configuration>
 	<dependencies>
 	 <dependency>
-		<groupId>com.wuba</groupId>
+		<groupId>io.github.wuba</groupId>
 		<artifactId>wsilk-core</artifactId>
 		<version>${wsilk-version}</version>
 	 </dependency>
