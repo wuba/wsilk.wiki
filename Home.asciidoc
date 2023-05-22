@@ -422,15 +422,11 @@ public class UserMapper {
 		return super.init(em);
 	}
 
-	public BiConsumer<JavaWriter, SourceEntityMeta> propertiesConsumer() {
-		return (writer, em) -> {
-		};
+	public void properties(JavaWriter writer, SourceEntityMeta em) throws IOException {
 	}
 
 	@Override
-	public BiConsumer<JavaWriter, SourceEntityMeta> importConsumer() {
-		return super.importConsumer().andThen((writer, em) -> {
-		});
+	public void importPackage(JavaWriter writer, SourceEntityMeta em) throws IOException {
 	}
 }
 
